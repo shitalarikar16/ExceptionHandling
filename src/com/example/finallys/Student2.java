@@ -11,5 +11,6 @@ public class Student2 {
 		} finally {
 			System.out.println("Inside finally block");
 		}
+		System.out.println("hello");
 	}
 }

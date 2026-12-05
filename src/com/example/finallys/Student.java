@@ -5,7 +5,7 @@ public class Student {
 	public static void main(String[] args) {
 
 		try {
-			int a = 25 / 0;
+			int a = 50 / 0;
 		} catch (Exception e) {
 			System.out.println("Inside catch block>>>" + e);
 		} finally {
